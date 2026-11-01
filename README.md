@@ -1,4 +1,4 @@
-# zwift
+# Zwift
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,4 +64,83 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Zwift — online multiplayer indoor cycling and running platform
+Zwift is a Long Beach, California online fitness company that operates a multiplayer indoor cycling and running platform combining stationary smart trainers and bikes with a 3D virtual-world game client. Riders and runners use a smart trainer, smart bike (such as the in-house Zwift Ride), treadmill, or pod to drive an avatar through fictional worlds (Watopia, Makuri Islands) and licensed real-world routes, joining structured workouts, group rides, races, training plans, and 24/7 events alongside a global community of more than a million members. The platform pairs with smart trainers and heart-rate monitors over Bluetooth and ANT+, and the Zwift Companion mobile app provides in-game messaging, ride control, and route discovery. Zwift does not operate a general public developer portal, OpenAPI reference, or open-source SDK. Its developer surface is limited to a private, application-only Structured Training API for approved training partners (TrainingPeaks, TrainerRoad, Wahoo SYSTM, JOIN Cycling and similar coaching platforms) that lets external workout builders push custom workouts into a rider's Zwift account, plus one-way activity-export connections to Strava, TrainingPeaks, Garmin Connect, MapMyRide, MapMyRun, Adidas Running, Technogym, Fitbit, Wahoo, Apple Health, and Withings. There is no public REST surface, OAuth client registration, or partner self-service available to general developers — third-party tools (community libraries, ZwiftPower, Sauce for Zwift) interact with Zwift via reverse-engineered private endpoints, not a sanctioned API. Zwift is a paid consumer subscription business; revenue comes from monthly memberships and hardware sales (Zwift Ride, Zwift Cog, Zwift Click, Zwift Play).
+
+**Areas:** Cycling · Running · Indoor Cycling · Smart Trainers · Fitness · Online Fitness · Virtual Training · Esports · Structured Training · Workouts · Multiplayer · Gamified Fitness
+
+## Zwift on APIs.io
+
+Everything profiled for Zwift is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zwift/](https://apis.io/providers/zwift/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Zwift Domain Security](https://apis.io/security/zwift/zwift-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.zwift.com)
+- [Pricing](https://www.zwift.com/eu/pricing)
+- [Support](https://support.zwift.com)
+- [Terms of service](https://www.zwift.com/eu/tos)
+- [Privacy policy](https://www.zwift.com/eu/privacy)
+
+## API Evangelist rating
+
+**Kin Score 7.3** — minimal · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 49.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 4.8 |
+| Access clarity | 10.5 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zwift/](https://apis.io/providers/zwift/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Zwift: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/zwift/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
